@@ -326,7 +326,6 @@
     )
   )
 )
-
 ;; Claim distribution for a specific cycle
 (define-public (claim-distribution (cycle uint))
   (let
