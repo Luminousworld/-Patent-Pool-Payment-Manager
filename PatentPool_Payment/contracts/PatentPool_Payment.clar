@@ -365,7 +365,6 @@
     )
   )
 )
-
 ;; Deactivate a patent
 (define-public (deactivate-patent (patent-id uint))
   (let
