@@ -59,7 +59,6 @@
     last-payment-cycle: uint
   }
 )
-
 ;; Distribution records per cycle
 (define-map cycle-distributions
   { cycle: uint }
