@@ -209,7 +209,6 @@
     (ok patent-id)
   )
 )
-
 ;; Make a licensing payment
 (define-public (make-payment (patent-id uint) (amount uint))
   (let
