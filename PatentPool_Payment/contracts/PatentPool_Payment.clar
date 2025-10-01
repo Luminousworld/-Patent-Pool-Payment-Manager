@@ -275,7 +275,6 @@
     (ok payment-id)
   )
 )
-
 ;; Advance to next distribution cycle
 (define-public (advance-cycle)
   (let
