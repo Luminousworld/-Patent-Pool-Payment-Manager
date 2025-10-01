@@ -37,7 +37,6 @@
     registered-cycle: uint
   }
 )
-
 ;; Pool members (patent holders)
 (define-map members
   { member: principal }
