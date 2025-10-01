@@ -78,7 +78,6 @@
     claimed: bool
   }
 )
-
 ;; Payment transactions
 (define-map payment-records
   { payment-id: uint }
