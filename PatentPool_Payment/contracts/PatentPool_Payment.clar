@@ -300,7 +300,6 @@
     (ok (+ current-cycle u1))
   )
 )
-
 ;; Calculate and set claimable amount for a member
 (define-public (calculate-distribution (member principal) (cycle uint))
   (let
