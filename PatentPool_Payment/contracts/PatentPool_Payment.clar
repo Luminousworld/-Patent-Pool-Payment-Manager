@@ -399,7 +399,6 @@
     (ok (var-get pool-active))
   )
 )
-
 ;; Withdraw admin fees
 (define-public (withdraw-admin-fees (amount uint))
   (begin
