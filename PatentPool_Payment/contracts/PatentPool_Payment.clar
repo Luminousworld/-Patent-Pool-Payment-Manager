@@ -151,7 +151,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new patent in the pool
 (define-public (register-patent (patent-id uint) (title (string-ascii 100)) (royalty-share uint))
   (let
